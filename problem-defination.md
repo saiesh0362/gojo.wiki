@@ -1,3 +1,4 @@
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -117,16 +118,6 @@ td
 .xl77
 	{color:windowtext;
 	border:none;}
-.xl78
-	{font-size:16.0pt;
-	font-weight:700;
-	text-align:center;}
-.xl79
-	{color:windowtext;
-	font-size:12.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	white-space:normal;}
 -->
 </style>
 </head>
@@ -160,14 +151,6 @@ TEAM Number -1 |   |   |   |  
 18 | Is the machine   portable? | Yes, it is portable. |   | yes |  
 19 | Can I track my usage   or the inventory of drill bits? | Yes,   many systems provide usage tracking and inventory management features. |   | yes |  
   |   |   |   |   |  
-  |   |   |   |   |  
-  |   |   |   |   |  
-  | Problem Definition |  
-  | Design a   automatic drill bit dispenser, which is portable and user friendly. The   machine should dispense one drill bit at a time and should have the capacity   to hold different size of drill bits. The machine must have dimensions of   less than 2 cubic feet. The machine should be built in Rs.3000 budget and   within 60 days. |  
-  |  
-  |  
-  |  
-  |  
 
 
 
